@@ -1,5 +1,3 @@
-# Sales_Product-And-Catagory-Performance.
-Excel-based Sales Performance Dashboard analyzing revenue, gross profit, profit margins, product performance, regional sales and monthly trends using PivotTables, Excel formulas and charts.
 # Dashboard 2: Sales Performance & Product Category Analysis Dashboard
 
 ## Project Overview
@@ -75,11 +73,6 @@ These findings reflect the workbook's Pivot Table totals.
 3. Review the product and category visualizations.
 4. Use available slicers and filters to explore the data.
 5. Refer to **`privot  table 2`** for supporting summary values.
-
-## Repository Files
-
-- `complete_Project.xlsx` - Excel workbook with both dashboards and supporting data
-- `Dashboard2_README.md` - This project description
 
 ## Author
 
